@@ -18,6 +18,6 @@ spec:
     spec:
       containers:
       - name: petapp
-        image: gayathrirudra/petapp:1e67984cd62de5ecbba736c5ed46a45983de4985
+        image: gayathrirudra/petapp:792f81c611bcca693bad9989d914785e74e7995d
         ports:
         - containerPort: 8080
